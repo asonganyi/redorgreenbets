@@ -81,7 +81,7 @@ Some of the existing issues in the binary options market that redorgreenbets.com
 
 ## *1.3 The following table compares typical binaty options broker and redorgreenbets.com platform.*
 
-|  Compares    | Typical Brokers | BlockOptions.io   |
+|  Compares    | Typical Brokers | redorgreenbets.com   |
 | :----------  | :---------- | :---------- |
 | Transparency | Very Little |  100% Transparency    |
 | Manipulable  | Uncertain   |  Can't   |
@@ -102,7 +102,7 @@ We will release an MVP in Feb 2027 and publish further development plans accordi
 
 Built 100% on blockchain, redorgreenbets.com fetches asset price data from an oracle by using Orcalize service running on smart contract. We will use a build-in wallet to fetch start time price and pass it to smart contract, compare the start time price, expiry price and reward winning traders immediately by smart contract. No additional database and server-side needed. Not even the slightest window for cheating and scams. No delay payments and deny payments. Although we will simplify this in the MVP version, but it will be implemented eventually.
 
-![RedOrGreenBets rogFlowChart](assets/rogFlowChart.png)
+![RedOrGreenBets rogFlowChart](/assets/rogFlowChart.png)
 
 ## *2.2 Roles*
 
@@ -246,7 +246,7 @@ RoG also a second in-trade currency besides BnB, it will add value to token and 
 
 The traditional binary options platform also known as "brokers trade against traders". Traders register/login to system, funding with fiat money via credit card/PayPal/Wire transfer to broker’s account, get account credited after broker’s auditing. Trading and rewarding by broker’s server side, the price feed also provided by broker’s server side. And how much and when traders get their withdraw is also processed by brokers. It can’t be a provably fair game as brokers makes money while traders loss.
 
-![RedOrGreenBets traditionalFlowChart](assets/traditionalFlowChart.png)
+![RedOrGreenBets traditionalFlowChart](/assets/traditionalFlowChart.png)
 
 *3.1.1 Traditional binary option sites using Bitcoin*
 
@@ -273,7 +273,7 @@ seconds – 1 min. Oraclize’s smart contract bring back start price.
 smart contract with expiry price, traders get e.g. 175% of trading
 amount as reward by trading smart contract if win or 1 gwei if lost.
 
-![RedOrGreenBets mvpFlowChart](assets/mvpFlowChart.png)
+![RedOrGreenBets mvpFlowChart](/assets/mvpFlowChart.png)
 
 *3.2.3 The UI of MVP:*
 
@@ -303,7 +303,7 @@ blockchain.
 smart contract with expiry price, traders get e.g. 175% of trading  
 amount as reward by trading smart contract if win or -100%  if lost.
 
-![RedOrGreenBets tradeUi](assets/tradeUi.png)
+![RedOrGreenBets tradeUi](/assets/tradeUi.png)
 
 The UI of build-in wallet version will be similar to this, with one click traders can start a trade on site, no need to open 3rd wallet.
 
@@ -327,7 +327,7 @@ in private chain, and the reward is stored in private chain too.
 When traders would like to end trades, redorgreenbets.com will transfer  
 the fund to public chain from private chain.  
 
-![RedOrGreenBets privateChainFlowChart](assets/privateChainFlowChart.png)
+![RedOrGreenBets privateChainFlowChart](/assets/privateChainFlowChart.png)
 
 Although in the last version, the traders only need to pay one TX fee, but other TX fees still come from traders in the end. redorgreenbets.com can provide the highest reward rate to traders only by reducing any costs as much as possible, in private chain + public chain version, we also can reduce the Oraclize service’s cost by bring in are own oracle service. 
 
@@ -341,7 +341,7 @@ The competition is very fierce in binary options industry, traditional binary op
 
 ## **DISCLAIMER**
 
-This document is for informational purposes only and does not constitute an offer or solicitation to sell shares or securities in BlockOptions.io. or any related or associated company. Any such offer or solicitation would only be made by a confidential offering memorandum and in accordance with applicable securities and other laws. None of the information or analyses presented are intended to form the basis for any investment decision, and no specific recommendations are intended. Accordingly, this document does not constitute investment advice or counsel or solicitation for investment in any security. This document does not constitute or form part of, and should not be construed as, any offer for sale or subscription of, or any invitation to offer to buy or subscribe for, any securities, nor should it or any part of it form the basis of or be relied on in any connection with, any contract or commitment whatsoever. redorgreenbets expressly disclaims any and all responsibility for any direct or consequential loss or damage of any kind whatsoever arising directly or indirectly from: (i) reliance on any information contained in this document, (ii) any error, omission or inaccuracy in any such information or (iii) any action resulting therefrom.
+This document is for informational purposes only and does not constitute an offer or solicitation to sell shares or securities in redorgreenbets.com. or any related or associated company. Any such offer or solicitation would only be made by a confidential offering memorandum and in accordance with applicable securities and other laws. None of the information or analyses presented are intended to form the basis for any investment decision, and no specific recommendations are intended. Accordingly, this document does not constitute investment advice or counsel or solicitation for investment in any security. This document does not constitute or form part of, and should not be construed as, any offer for sale or subscription of, or any invitation to offer to buy or subscribe for, any securities, nor should it or any part of it form the basis of or be relied on in any connection with, any contract or commitment whatsoever. redorgreenbets expressly disclaims any and all responsibility for any direct or consequential loss or damage of any kind whatsoever arising directly or indirectly from: (i) reliance on any information contained in this document, (ii) any error, omission or inaccuracy in any such information or (iii) any action resulting therefrom.
 
 ## **Contact**
 
