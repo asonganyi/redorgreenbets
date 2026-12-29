@@ -303,7 +303,7 @@ blockchain.
 smart contract with expiry price, traders get e.g. 175% of trading  
 amount as reward by trading smart contract if win or -100%  if lost.
 
-![RedOrGreenBets tradeUi](/assets/tradeUi.png)
+![RedOrGreenBets tradeUi](/assets/TradeUi.png)
 
 The UI of build-in wallet version will be similar to this, with one click traders can start a trade on site, no need to open 3rd wallet.
 
